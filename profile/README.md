@@ -1,8 +1,8 @@
 # Zarel
 
-**Governed AI operations. The AI proposes; the contract decides; the runtime enforces.**
+**A platform for building AI agents that can only do what your rules allow.**
 
-Zarel is a runtime for AI that acts on money, customer data or production records. The model proposes an action as data. A contract you declare and approve decides which actions may run and with which values, and the runtime enforces it outside the model. Every state transition and flow step is hash-chained and sealed with signed checkpoints, so an auditor can check the record offline with a verifier they run themselves. It is tamper-evident: it detects an alteration, it does not prevent one.
+Zarel is a platform for building AI agents. Their rules aren't in a prompt the model can ignore, or in code you redeploy every time they change. They live in a contract your team writes. The model proposes each action, but it only runs if the contract allows it: code checks that, not an AI. When a rule changes, your team publishes a new version of the contract, with no redeploy. Every state transition and flow step is hash-chained and sealed with signed checkpoints, so an auditor can check the record offline with a verifier they run themselves. It is tamper-evident: it detects an alteration, it does not prevent one.
 
 Pre-launch. No certifications.
 
