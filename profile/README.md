@@ -1,10 +1,14 @@
 # Zarel
 
-**A platform for building AI agents that can only do what your rules allow.**
+**Build agents for a business that never stops changing.**
 
-Zarel is a platform for building AI agents. Their rules aren't in a prompt the model can ignore, or in code you redeploy every time they change. They live in a contract your team writes. The model proposes each action, but it only runs if the contract allows it: code checks that, not an AI. When a rule changes, your team publishes a new version of the contract, with no redeploy. Every state transition and flow step is hash-chained and sealed with signed checkpoints, so an auditor can check the record offline with a verifier they run themselves. It is tamper-evident: it detects an alteration, it does not prevent one.
+Zarel is a platform for building AI agents. What the agent can do and who authorizes it isn't left in a prompt the model can ignore, or scattered across code and a database: it's in a contract. The model proposes each action, and an engine checks it against the contract before it runs: code, not AI. Before you publish a change to the contract, you see which real cases would have gone differently, and it applies with no redeploy.
 
-Pre-launch. No certifications.
+The data the agent needs, users and roles, approvals, environments and channels come built in, declared in the same contract.
+
+Every change the agent makes through Zarel is recorded with the contract version that allowed it. State transitions and flow steps are hash-chained and sealed with signed checkpoints, so an auditor can check the record offline with a verifier they run themselves. It is tamper-evident: it detects an alteration, it does not prevent one.
+
+Pre-launch: it can't be tried yet. No certifications.
 
 ## Public today, on npm
 
@@ -25,7 +29,7 @@ The runtime itself is closed source.
 
 ## Reading
 
-The reasoning behind the design is at [zarel.ai/blog](https://zarel.ai/blog), starting with [You can't fight probabilism with probabilism](https://zarel.ai/blog/you-cant-fight-probabilism-with-probabilism).
+Articles for whoever builds agents, and some written for one solution, at [zarel.ai/blog](https://zarel.ai/blog), starting with [You can't fight probabilism with probabilism](https://zarel.ai/blog/you-cant-fight-probabilism-with-probabilism).
 
 ## Contact
 
