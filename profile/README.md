@@ -25,6 +25,18 @@ Their source is public in this organization:
 - [`zarel-cli`](https://github.com/Zarel-AI/zarel-cli): `cli`.
 - [`zarel-sdk-typescript`](https://github.com/Zarel-AI/zarel-sdk-typescript): `sdk`.
 
+## Opening next
+
+These repositories exist and get their first source soon. Their packages are not on npm yet.
+
+- [`zarel-contract`](https://github.com/Zarel-AI/zarel-contract): the contract language. `@zarel-ai/contract`, its offline validator `@zarel-ai/contract-validate`, and `zarel-contract-design`, the skill an AI assistant uses to design a contract with you.
+- [`zarel-ui`](https://github.com/Zarel-AI/zarel-ui): `@zarel-ai/react`, `@zarel-ai/ui-kit` and `@zarel-ai/web-auth`, for building applications on Zarel.
+- [`zarel-openapi`](https://github.com/Zarel-AI/zarel-openapi): the OpenAPI description of the Zarel API.
+- [`zarel-channels`](https://github.com/Zarel-AI/zarel-channels): messaging channels, starting with the WhatsApp Cloud API.
+- [`zarel-payments`](https://github.com/Zarel-AI/zarel-payments): the payment port and its provider adapters.
+
+Channels and payments are open so that anyone can read how Zarel handles messages and money.
+
 The runtime itself is closed source.
 
 ## Reading
