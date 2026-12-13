@@ -10,32 +10,22 @@ Every change the agent makes through Zarel is recorded with the contract version
 
 Pre-launch: it can't be tried yet. No certifications.
 
-## Public today, on npm
+## Open source, on npm
 
-| Package | What it is | License |
-| --- | --- | --- |
-| [`@zarel-ai/audit-chain`](https://www.npmjs.com/package/@zarel-ai/audit-chain) | Offline verifier for the audit hash chain. Zero runtime dependencies. | Apache-2.0 |
-| [`@zarel-ai/audit-tsa`](https://www.npmjs.com/package/@zarel-ai/audit-tsa) | Offline RFC 3161 timestamp-token verifier and Merkle inclusion proofs. | Apache-2.0 |
-| [`@zarel-ai/cli`](https://www.npmjs.com/package/@zarel-ai/cli) | The `zarel` CLI, including `zarel verify`. | MIT |
-| [`@zarel-ai/sdk`](https://www.npmjs.com/package/@zarel-ai/sdk) | TypeScript SDK for the Zarel API. | MIT |
+Each repository publishes its packages to npm from its own CI, with provenance.
 
-Their source is public in this organization:
+| Repository | Packages | What it is | License |
+| --- | --- | --- | --- |
+| [`zarel-contract`](https://github.com/Zarel-AI/zarel-contract) | [`contract`](https://www.npmjs.com/package/@zarel-ai/contract), [`contract-validate`](https://www.npmjs.com/package/@zarel-ai/contract-validate), [`contract-design`](https://www.npmjs.com/package/@zarel-ai/contract-design) | The contract language: its parser and schema, an offline validator, and `zarel-contract-design`, the skill an AI assistant uses to design a contract with you. | MIT |
+| [`zarel-sdk-typescript`](https://github.com/Zarel-AI/zarel-sdk-typescript) | [`sdk`](https://www.npmjs.com/package/@zarel-ai/sdk), [`edge-kit`](https://www.npmjs.com/package/@zarel-ai/edge-kit), [`egress-http`](https://www.npmjs.com/package/@zarel-ai/egress-http) | The TypeScript SDK for the Zarel API, and what the edge processes share. | MIT |
+| [`zarel-cli`](https://github.com/Zarel-AI/zarel-cli) | [`cli`](https://www.npmjs.com/package/@zarel-ai/cli) | The `zarel` CLI, including `zarel verify`. | MIT |
+| [`zarel-openapi`](https://github.com/Zarel-AI/zarel-openapi) | [`openapi`](https://www.npmjs.com/package/@zarel-ai/openapi) | The OpenAPI description of the Zarel API. | MIT |
+| [`zarel-ui`](https://github.com/Zarel-AI/zarel-ui) | [`react`](https://www.npmjs.com/package/@zarel-ai/react), [`ui-kit`](https://www.npmjs.com/package/@zarel-ai/ui-kit), [`web-auth`](https://www.npmjs.com/package/@zarel-ai/web-auth) | For building applications on Zarel. | MIT |
+| [`zarel-audit-verifier`](https://github.com/Zarel-AI/zarel-audit-verifier) | [`audit-chain`](https://www.npmjs.com/package/@zarel-ai/audit-chain), [`audit-tsa`](https://www.npmjs.com/package/@zarel-ai/audit-tsa) | Offline verifiers for the audit hash chain and its RFC 3161 timestamps. | Apache-2.0 |
+| [`zarel-channels`](https://github.com/Zarel-AI/zarel-channels) | [`channel-port`](https://www.npmjs.com/package/@zarel-ai/channel-port), [`channels`](https://www.npmjs.com/package/@zarel-ai/channels), [`channels-edge`](https://www.npmjs.com/package/@zarel-ai/channels-edge) | Messaging channels, starting with the WhatsApp Cloud API. | Apache-2.0 |
+| [`zarel-payments`](https://github.com/Zarel-AI/zarel-payments) | [`payment-port`](https://www.npmjs.com/package/@zarel-ai/payment-port), [`payment-fake`](https://www.npmjs.com/package/@zarel-ai/payment-fake), [`payments`](https://www.npmjs.com/package/@zarel-ai/payments), [`payments-edge`](https://www.npmjs.com/package/@zarel-ai/payments-edge) | The payment port and its provider adapters. | Apache-2.0 |
 
-- [`zarel-audit-verifier`](https://github.com/Zarel-AI/zarel-audit-verifier): `audit-chain` and `audit-tsa`.
-- [`zarel-cli`](https://github.com/Zarel-AI/zarel-cli): `cli`.
-- [`zarel-sdk-typescript`](https://github.com/Zarel-AI/zarel-sdk-typescript): `sdk`.
-
-## Opening next
-
-These repositories exist and get their first source soon. Their packages are not on npm yet.
-
-- [`zarel-contract`](https://github.com/Zarel-AI/zarel-contract): the contract language. `@zarel-ai/contract`, its offline validator `@zarel-ai/contract-validate`, and `zarel-contract-design`, the skill an AI assistant uses to design a contract with you.
-- [`zarel-ui`](https://github.com/Zarel-AI/zarel-ui): `@zarel-ai/react`, `@zarel-ai/ui-kit` and `@zarel-ai/web-auth`, for building applications on Zarel.
-- [`zarel-openapi`](https://github.com/Zarel-AI/zarel-openapi): the OpenAPI description of the Zarel API.
-- [`zarel-channels`](https://github.com/Zarel-AI/zarel-channels): messaging channels, starting with the WhatsApp Cloud API.
-- [`zarel-payments`](https://github.com/Zarel-AI/zarel-payments): the payment port and its provider adapters.
-
-Channels and payments are open so that anyone can read how Zarel handles messages and money.
+Every package is under the `@zarel-ai` scope. Channels and payments are open so that anyone can read how Zarel handles messages and money.
 
 The runtime itself is closed source.
 
