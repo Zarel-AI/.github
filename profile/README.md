@@ -1,10 +1,10 @@
 # Zarel
 
-**Build agents for a business that never stops changing.**
+**AI proposes, the contract decides.**
 
-Zarel is a platform for building AI agents. What the agent can do and who authorizes it isn't left in a prompt the model can ignore, or scattered across code and a database: it's in a contract. The model proposes each action, and an engine checks it against the contract before it runs: code, not AI. Before you publish a change to the contract, you see which real cases would have gone differently, and it applies with no redeploy.
+Zarel is a platform for building AI agents that run real operations: charging, approving, changing data. What the agent may do is written in a contract: the steps, the data, who authorises what and within which limits. The model proposes each action, and an engine checks it against the contract before it runs. The engine is code, not a model: if the contract doesn't allow it, it doesn't run.
 
-The data the agent needs, users and roles, approvals, environments and channels come built in, declared in the same contract.
+Change the contract and the agent changes, with no code to generate and no redeploy. Before you publish a change, you see which real cases would have gone differently. The data the agent needs, users and roles, approvals, environments and channels come built in, declared in the same contract.
 
 Every change the agent makes through Zarel is recorded with the contract version that allowed it. State transitions and flow steps are hash-chained and sealed with signed checkpoints, so an auditor can check the record offline with a verifier they run themselves. It is tamper-evident: it detects an alteration, it does not prevent one.
 
